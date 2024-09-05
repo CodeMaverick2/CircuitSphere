@@ -24,6 +24,7 @@
 | [0048-rotate-image](https://github.com/CodeMaverick2/DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/CodeMaverick2/DSA/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/CodeMaverick2/DSA/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/CodeMaverick2/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0283-move-zeroes) |
@@ -37,6 +38,7 @@
 | [0015-3sum](https://github.com/CodeMaverick2/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/CodeMaverick2/DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/CodeMaverick2/DSA/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/CodeMaverick2/DSA/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/CodeMaverick2/DSA/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
@@ -45,6 +47,7 @@
 | [0015-3sum](https://github.com/CodeMaverick2/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/CodeMaverick2/DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/CodeMaverick2/DSA/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/CodeMaverick2/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
 ## Hash Table
