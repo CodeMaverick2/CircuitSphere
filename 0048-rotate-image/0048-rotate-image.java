@@ -3,7 +3,9 @@ class Solution {
         int n = A.length;
         for(int i=0;i<n;i++){
             for(int j=i+1;j<n;j++){
-                swap(i,j,A);
+                int temp = A[i][j];
+                A[i][j] = A[j][i];
+                A[j][i] = temp;
             }
         }
         for(int i=0;i<n;i++){
@@ -13,10 +15,5 @@ class Solution {
                 A[i][n-j-1] = temp;
             }
         }
-    }
-    public void swap(int i, int j, int[][]A){
-        int temp = A[i][j];
-        A[i][j] = A[j][i];
-        A[j][i] = temp;
     }
 }
