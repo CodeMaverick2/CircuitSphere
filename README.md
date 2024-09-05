@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/CodeMaverick2/DSA/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/CodeMaverick2/DSA/tree/master/0048-rotate-image) |
 ## String
 |  |
 | ------- |
@@ -20,6 +21,7 @@
 | [0015-3sum](https://github.com/CodeMaverick2/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/CodeMaverick2/DSA/tree/master/0018-4sum) |
 | [0041-first-missing-positive](https://github.com/CodeMaverick2/DSA/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/CodeMaverick2/DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/CodeMaverick2/DSA/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/CodeMaverick2/DSA/tree/master/0128-longest-consecutive-sequence) |
@@ -80,5 +82,6 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/CodeMaverick2/DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
