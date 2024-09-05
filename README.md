@@ -16,6 +16,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/CodeMaverick2/DSA/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/CodeMaverick2/DSA/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/CodeMaverick2/DSA/tree/master/0075-sort-colors) |
@@ -41,6 +42,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/CodeMaverick2/DSA/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/CodeMaverick2/DSA/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/CodeMaverick2/DSA/tree/master/0128-longest-consecutive-sequence) |
