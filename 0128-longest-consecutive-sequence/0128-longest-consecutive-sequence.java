@@ -1,24 +1,22 @@
 class Solution {
     public int longestConsecutive(int[] nums) {
-        Arrays.sort(nums);
-        int ans = 1;
         int n = nums.length;
-        if(n==0){
-            return 0;
+        int ans = 0;
+        HashSet<Integer> s = new HashSet<>();
+        for(int i : nums){
+            s.add(i);
         }
-        for(int i=0;i<n-1;i++){
-            int a = 1;
-            if(nums[i]==nums[i+1]){
+        for(int i=0;i<n;i++){
+            int curr = nums[i];
+            int curans = 1;
+            if(s.contains(curr-1)){
                 continue;
             }
-            while(i+1<n && nums[i]+1==nums[i+1]){
-                a++;
-                i++;
-                while(i+1<n && nums[i]==nums[i+1]){
-                    i++;
-                }
+            while(s.contains(curr+1)){
+                curr++;
+                curans++;
             }
-            ans = Math.max(a,ans);
+            ans = Math.max(ans, curans);
         }
         return ans;
     }
