@@ -17,6 +17,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/CodeMaverick2/DSA/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/CodeMaverick2/DSA/tree/master/0015-3sum) |
 | [0041-first-missing-positive](https://github.com/CodeMaverick2/DSA/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/CodeMaverick2/DSA/tree/master/0075-sort-colors) |
@@ -30,12 +31,14 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/CodeMaverick2/DSA/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/CodeMaverick2/DSA/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/CodeMaverick2/DSA/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/CodeMaverick2/DSA/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/CodeMaverick2/DSA/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
