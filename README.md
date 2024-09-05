@@ -17,6 +17,7 @@
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/CodeMaverick2/DSA/tree/master/0041-first-missing-positive) |
+| [0073-set-matrix-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/CodeMaverick2/DSA/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/CodeMaverick2/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
@@ -41,6 +42,7 @@
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/CodeMaverick2/DSA/tree/master/0041-first-missing-positive) |
+| [0073-set-matrix-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/CodeMaverick2/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -67,4 +69,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
