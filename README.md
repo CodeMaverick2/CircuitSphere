@@ -9,6 +9,7 @@
 | [0204-count-primes](https://github.com/CodeMaverick2/DSA/tree/master/0204-count-primes) |
 | [1284-four-divisors](https://github.com/CodeMaverick2/DSA/tree/master/1284-four-divisors) |
 | [1585-the-kth-factor-of-n](https://github.com/CodeMaverick2/DSA/tree/master/1585-the-kth-factor-of-n) |
+| [2609-distinct-prime-factors-of-product-of-array](https://github.com/CodeMaverick2/DSA/tree/master/2609-distinct-prime-factors-of-product-of-array) |
 ## String
 |  |
 | ------- |
@@ -41,6 +42,7 @@
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
 | [1046-max-consecutive-ones-iii](https://github.com/CodeMaverick2/DSA/tree/master/1046-max-consecutive-ones-iii) |
 | [1284-four-divisors](https://github.com/CodeMaverick2/DSA/tree/master/1284-four-divisors) |
+| [2609-distinct-prime-factors-of-product-of-array](https://github.com/CodeMaverick2/DSA/tree/master/2609-distinct-prime-factors-of-product-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -72,6 +74,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
+| [2609-distinct-prime-factors-of-product-of-array](https://github.com/CodeMaverick2/DSA/tree/master/2609-distinct-prime-factors-of-product-of-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -126,6 +129,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/CodeMaverick2/DSA/tree/master/0204-count-primes) |
 | [1585-the-kth-factor-of-n](https://github.com/CodeMaverick2/DSA/tree/master/1585-the-kth-factor-of-n) |
+| [2609-distinct-prime-factors-of-product-of-array](https://github.com/CodeMaverick2/DSA/tree/master/2609-distinct-prime-factors-of-product-of-array) |
 ## Sliding Window
 |  |
 | ------- |
