@@ -8,6 +8,7 @@
 | [0048-rotate-image](https://github.com/CodeMaverick2/DSA/tree/master/0048-rotate-image) |
 | [0204-count-primes](https://github.com/CodeMaverick2/DSA/tree/master/0204-count-primes) |
 | [1284-four-divisors](https://github.com/CodeMaverick2/DSA/tree/master/1284-four-divisors) |
+| [1585-the-kth-factor-of-n](https://github.com/CodeMaverick2/DSA/tree/master/1585-the-kth-factor-of-n) |
 ## String
 |  |
 | ------- |
@@ -118,4 +119,5 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/CodeMaverick2/DSA/tree/master/0204-count-primes) |
+| [1585-the-kth-factor-of-n](https://github.com/CodeMaverick2/DSA/tree/master/1585-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
