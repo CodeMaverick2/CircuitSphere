@@ -1,53 +1,50 @@
-class Solution {  
-    public int reversePairs(int[] A) {  
-        if (A == null || A.length < 2) {  
-            return 0;  
-        }  
-        return mergeSort(A, 0, A.length - 1);  
-    }  
-    
-    private int mergeSort(int[] A, int left, int right) {  
-        if (left >= right) {  
-            return 0;  
-        }  
-        
-        int mid = left + (right - left) / 2;  
-        int count = mergeSort(A, left, mid) + mergeSort(A, mid + 1, right);  
-        
-        // Count reverse pairs  
-        int j = mid + 1;  
-        for (int i = left; i <= mid; i++) {  
-            while (j <= right && A[i] > 2L * A[j]) {  
-                j++;  
-            }  
-            count += (j - (mid + 1)); // Count how many elements in the right half are valid  
-        }  
-        
-        // Merge the two halves  
-        int[] temp = new int[right - left + 1];  
-        int k = 0, leftIndex = left, rightIndex = mid + 1;  
-        
-        while (leftIndex <= mid && rightIndex <= right) {  
-            if (A[leftIndex] <= A[rightIndex]) {  
-                temp[k++] = A[leftIndex++];  
-            } else {  
-                temp[k++] = A[rightIndex++];  
-            }  
-        }  
-        
-        while (leftIndex <= mid) {  
-            temp[k++] = A[leftIndex++];  
-        }  
-        
-        while (rightIndex <= right) {  
-            temp[k++] = A[rightIndex++];  
-        }  
-        
-        // Copy the sorted elements back into the original array  
-        for (int i = 0; i < temp.length; i++) {  
-            A[left + i] = temp[i];  
-        }  
-        
-        return count;  
-    }  
+class Solution {
+    int mod = (int)(1e9+7);
+    public int reversePairs(int[] A) {
+        return m(0,A.length-1,A);
+    }
+    public int m(int s, int e, int[]A){
+        int ans = 0;
+        if(s<e){
+            int mid = s+(e-s)/2;
+            ans += m(s,mid,A);
+            ans += m(mid+1,e,A);
+            ans += ms(s,mid,e,A);
+        }
+        return ans;
+    }
+    public int ms(int s, int m, int e, int[]A){
+        int l = s;
+        int r= m+1;
+        int[] temp = new int[e-s+1];
+        int ans = 0;
+        while(l<=m && r<=e){
+            if(A[l]<=2L*A[r]){
+                l++;
+            }else{
+                ans += m-l+1;
+                r++;
+            }
+        }
+        l = s;
+        r = m+1;
+        int k=0;
+        while(l<=m && r<=e){
+            if(A[l]<=A[r]){
+                temp[k++] = A[l++];
+            }else{
+                temp[k++] = A[r++];
+            }
+        }
+        while(l<=m){
+            temp[k++] = A[l++];
+        }
+        while(r<=e){
+            temp[k++] = A[r++];
+        }
+        for(int i=s;i<=e;i++){
+            A[i] = temp[i-s];
+        }
+        return ans;
+    }
 }
