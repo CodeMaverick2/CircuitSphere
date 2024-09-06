@@ -6,7 +6,7 @@ class Solution {
             HashSet<Character> st = new HashSet<>();
             int ln = 1;
             st.add(s.charAt(i));
-            if(ans>n-i-1){
+            if(ans>n-i){
                 break;
             }
             for(int j=i+1;j<n;j++){
