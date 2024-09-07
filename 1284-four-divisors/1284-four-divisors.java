@@ -21,6 +21,7 @@ class Solution {
                 ans--;
                 sum -= i;
             }
+    
         }
         int[] a = new int[2];
         a[0] = ans;
