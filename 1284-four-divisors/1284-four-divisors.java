@@ -21,7 +21,9 @@ class Solution {
                 ans--;
                 sum -= i;
             }
-    
+            if(ans>4){
+                break;
+            }
         }
         int[] a = new int[2];
         a[0] = ans;
