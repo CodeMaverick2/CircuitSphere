@@ -11,6 +11,7 @@
 | [1284-four-divisors](https://github.com/CodeMaverick2/DSA/tree/master/1284-four-divisors) |
 | [1585-the-kth-factor-of-n](https://github.com/CodeMaverick2/DSA/tree/master/1585-the-kth-factor-of-n) |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/CodeMaverick2/DSA/tree/master/2609-distinct-prime-factors-of-product-of-array) |
+| [2610-closest-prime-numbers-in-range](https://github.com/CodeMaverick2/DSA/tree/master/2610-closest-prime-numbers-in-range) |
 ## String
 |  |
 | ------- |
@@ -133,6 +134,7 @@
 | [0204-count-primes](https://github.com/CodeMaverick2/DSA/tree/master/0204-count-primes) |
 | [1585-the-kth-factor-of-n](https://github.com/CodeMaverick2/DSA/tree/master/1585-the-kth-factor-of-n) |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/CodeMaverick2/DSA/tree/master/2609-distinct-prime-factors-of-product-of-array) |
+| [2610-closest-prime-numbers-in-range](https://github.com/CodeMaverick2/DSA/tree/master/2610-closest-prime-numbers-in-range) |
 ## Sliding Window
 |  |
 | ------- |
