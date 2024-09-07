@@ -9,28 +9,28 @@ class Solution {
             }
         }
         if(idx==-1){
-            reverse(0,n-1,A);
+            r(0,n-1,A);
             return;
         }
         for(int i=n-1;i>idx;i--){
-            if(A[i]> A[idx]){
+            if(A[i]>A[idx]){
                 swap(i,idx,A);
                 break;
             }
         }
-        reverse(idx+1, n-1,A);
-
+        r(idx+1,n-1,A);
     }
-    public void reverse(int st, int e, int[]A){
+    public void swap(int i ,int j, int[]A){
+        int temp = A[i];
+        A[i] = A[j];
+        A[j] = temp;
+    }
+    public void r(int st, int e, int[]A){
         while(st<e){
             swap(st,e,A);
             st++;
             e--;
         }
     }
-    public void swap(int i, int j, int[]A){
-        int temp = A[i];
-        A[i] = A[j];
-        A[j] = temp;
-    }
+    
 }
