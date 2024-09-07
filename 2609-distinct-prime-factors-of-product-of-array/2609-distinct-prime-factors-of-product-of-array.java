@@ -1,26 +1,20 @@
 class Solution {
-    public int distinctPrimeFactors(int[] A) {
-        int max = A[0];
-        for(int i : A){
-            max = Math.max(i, max);
-        }
-        int[] spf = new int[max+1];
-        for(int i=0;i<=max;i++){
-            spf[i] = i;
-        }
-        for(int i=2;i*i<=max;i++){
-            if(spf[i]!=i)continue;
-            for(int j=i*i;j<=max;j+=i){
-                spf[j] = i;
-            }
-        }
-        HashSet<Integer> s = new HashSet<>();
-        for(int i : A){
-            while(i!=1){
-                s.add(spf[i]);
-                i /= spf[i];
-            }
+    HashSet<Integer> s;
+    public int distinctPrimeFactors(int[] nums) {
+        s = new HashSet<>();
+        for(int i : nums){
+            f(i);
         }
         return s.size();
+    }
+    public void f(int A){
+        int i=2;
+        while(A!=1){
+            while(A%i==0){
+                s.add(i);
+                A /=i;
+            }
+            i++;
+        }
     }
 }
