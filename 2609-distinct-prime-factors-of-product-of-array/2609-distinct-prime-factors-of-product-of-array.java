@@ -9,8 +9,9 @@ class Solution {
             spf[i] = i;
         }
         for(int i=2;i*i<=max;i++){
+            if(spf[i]!=i)continue;
             for(int j=i*i;j<=max;j+=i){
-                spf[j] = Math.min(spf[j], i);
+                spf[j] = i;
             }
         }
         HashSet<Integer> s = new HashSet<>();
