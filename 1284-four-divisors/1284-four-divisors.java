@@ -2,14 +2,11 @@ class Solution {
     public int sumFourDivisors(int[] nums) {
         int ans = 0;
         for(int i=0;i<nums.length;i++){
-            int[] a = cd(nums[i]);
-            if(a[0]==4){
-                ans += a[1];
-            }
+            ans += cd(nums[i]);
         }
         return ans;
     }
-    public int[] cd(int A){
+    public int cd(int A){
         int ans = 0;
         int sum = 0;
         for(int i=1;i*i<=A;i++){
@@ -25,9 +22,6 @@ class Solution {
                 break;
             }
         }
-        int[] a = new int[2];
-        a[0] = ans;
-        a[1] = sum;
-        return a;
+        return ans==4?sum:0;
     }
 }
