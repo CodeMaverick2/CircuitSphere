@@ -1,23 +1,21 @@
 class Solution {
-  public int[] prevPermOpt1(int[] arr) {
-         int nums[] = arr;
-        int i = nums.length - 2;
-        while (i >= 0 && nums[i + 1] >= nums[i]) {
+    public int[] prevPermOpt1(int[] arr) {
+        int n = arr.length;
+        int i=n-2;
+        while(i>=0 && arr[i]<=arr[i+1]){
             i--;
         }
-        if(i<0)
+        if(i<0)return arr;
+        int j = n-1;
+        while(j>i && (arr[j]>=arr[i]) || arr[j]==arr[j-1]){
+            j--;
+        }
+        swap(i,j,arr);
         return arr;
-            int j = nums.length - 1;
-            while (nums[j] >= nums[i]||(nums[j]==nums[j-1])) { //handle duplicates 
-                j--;
-            }
-            swap(nums, i, j);
-        return nums;
     }
-
-    private void swap(int[] nums, int i, int j) {
-        int temp = nums[i];
-        nums[i] = nums[j];
-        nums[j] = temp;
+    public void swap(int i, int j, int[] arr){
+        int temp = arr[i];
+        arr[i] = arr[j];
+        arr[j] = temp;
     }
 }
