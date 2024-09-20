@@ -33,17 +33,9 @@ class Solution {
                 }
                 a.add(p.val);
             }
-            int s = 0;
-            int e = a.size()-1;
             if(tu){
                 tu = false;
-                while(s<e){
-                    int temp = a.get(s);
-                    a.set(s, a.get(e));
-                    a.set(e,temp);
-                    s++;
-                    e--;
-                }
+                Collections.reverse(a);
             }else{
                 tu = true;
             }
