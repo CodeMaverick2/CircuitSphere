@@ -163,6 +163,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/CodeMaverick2/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/CodeMaverick2/DSA/tree/master/0053-maximum-subarray) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/CodeMaverick2/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Stack
 |  |
 | ------- |
@@ -183,15 +184,18 @@
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/CodeMaverick2/DSA/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/CodeMaverick2/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/CodeMaverick2/DSA/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/CodeMaverick2/DSA/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/CodeMaverick2/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/CodeMaverick2/DSA/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/CodeMaverick2/DSA/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/CodeMaverick2/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/CodeMaverick2/DSA/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
