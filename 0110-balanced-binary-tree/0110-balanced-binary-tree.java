@@ -15,18 +15,20 @@
  */
 class Solution {
     public boolean isBalanced(TreeNode root) {
-        return f(root)!=-1;
-    }
-    public int f(TreeNode A){
-        if(A==null)return 0;
-        int l = f(A.left);
-        int r = f(A.right);
-        if(l==-1 || r==-1){
-            return -1;
+        if(root==null){
+            return true;
         }
+        int l = h(root.left);
+        int r = h(root.right);
         if(Math.abs(l-r)>1){
-            return -1;
+            return false;
         }
-        return Math.max(l,r)+1;
+        return isBalanced(root.left) && isBalanced(root.right);
+    }
+    public int h(TreeNode A){
+        if(A==null){
+            return 0;
+        }
+        return 1+Math.max(h(A.left), h(A.right));
     }
 }
