@@ -15,10 +15,12 @@ class Solution {
             int n = q.size();
             int l = 0;
             int r = 0;
+            int min = q.peek().idx;
             for(int i=0;i<n;i++){
                 Pair p = q.poll();
                 TreeNode a = p.A;
                 int idx = p.idx;
+                idx -= min;
                 if(i==0){
                     l = idx;
                 }
