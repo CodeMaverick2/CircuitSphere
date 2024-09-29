@@ -8,6 +8,7 @@
 | [0007-reverse-integer](https://github.com/CodeMaverick2/DSA/tree/master/0007-reverse-integer) |
 | [0043-multiply-strings](https://github.com/CodeMaverick2/DSA/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/CodeMaverick2/DSA/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/CodeMaverick2/DSA/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/CodeMaverick2/DSA/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/CodeMaverick2/DSA/tree/master/0263-ugly-number) |
 | [0910-nth-magical-number](https://github.com/CodeMaverick2/DSA/tree/master/0910-nth-magical-number) |
@@ -183,6 +184,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/CodeMaverick2/DSA/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/CodeMaverick2/DSA/tree/master/0050-powx-n) |
 ## Tree
 |  |
 | ------- |
