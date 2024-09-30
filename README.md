@@ -9,6 +9,7 @@
 | [0043-multiply-strings](https://github.com/CodeMaverick2/DSA/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/CodeMaverick2/DSA/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/CodeMaverick2/DSA/tree/master/0050-powx-n) |
+| [0202-happy-number](https://github.com/CodeMaverick2/DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/CodeMaverick2/DSA/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/CodeMaverick2/DSA/tree/master/0263-ugly-number) |
 | [0910-nth-magical-number](https://github.com/CodeMaverick2/DSA/tree/master/0910-nth-magical-number) |
@@ -64,6 +65,7 @@
 | [0042-trapping-rain-water](https://github.com/CodeMaverick2/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/CodeMaverick2/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/CodeMaverick2/DSA/tree/master/0088-merge-sorted-array) |
+| [0202-happy-number](https://github.com/CodeMaverick2/DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/CodeMaverick2/DSA/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
@@ -84,6 +86,7 @@
 | [0073-set-matrix-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/CodeMaverick2/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/CodeMaverick2/DSA/tree/master/0202-happy-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
