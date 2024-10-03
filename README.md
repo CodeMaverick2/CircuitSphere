@@ -54,6 +54,7 @@
 | [1046-max-consecutive-ones-iii](https://github.com/CodeMaverick2/DSA/tree/master/1046-max-consecutive-ones-iii) |
 | [1139-previous-permutation-with-one-swap](https://github.com/CodeMaverick2/DSA/tree/master/1139-previous-permutation-with-one-swap) |
 | [1284-four-divisors](https://github.com/CodeMaverick2/DSA/tree/master/1284-four-divisors) |
+| [1694-make-sum-divisible-by-p](https://github.com/CodeMaverick2/DSA/tree/master/1694-make-sum-divisible-by-p) |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/CodeMaverick2/DSA/tree/master/2609-distinct-prime-factors-of-product-of-array) |
 ## Two Pointers
 |  |
@@ -90,6 +91,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
+| [1694-make-sum-divisible-by-p](https://github.com/CodeMaverick2/DSA/tree/master/1694-make-sum-divisible-by-p) |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/CodeMaverick2/DSA/tree/master/2609-distinct-prime-factors-of-product-of-array) |
 ## Bit Manipulation
 |  |
@@ -160,6 +162,7 @@
 |  |
 | ------- |
 | [1046-max-consecutive-ones-iii](https://github.com/CodeMaverick2/DSA/tree/master/1046-max-consecutive-ones-iii) |
+| [1694-make-sum-divisible-by-p](https://github.com/CodeMaverick2/DSA/tree/master/1694-make-sum-divisible-by-p) |
 ## Greedy
 |  |
 | ------- |
