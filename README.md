@@ -55,6 +55,7 @@
 | [1139-previous-permutation-with-one-swap](https://github.com/CodeMaverick2/DSA/tree/master/1139-previous-permutation-with-one-swap) |
 | [1284-four-divisors](https://github.com/CodeMaverick2/DSA/tree/master/1284-four-divisors) |
 | [1694-make-sum-divisible-by-p](https://github.com/CodeMaverick2/DSA/tree/master/1694-make-sum-divisible-by-p) |
+| [2581-divide-players-into-teams-of-equal-skill](https://github.com/CodeMaverick2/DSA/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/CodeMaverick2/DSA/tree/master/2609-distinct-prime-factors-of-product-of-array) |
 ## Two Pointers
 |  |
@@ -69,6 +70,7 @@
 | [0202-happy-number](https://github.com/CodeMaverick2/DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/CodeMaverick2/DSA/tree/master/0287-find-the-duplicate-number) |
+| [2581-divide-players-into-teams-of-equal-skill](https://github.com/CodeMaverick2/DSA/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 ## Sorting
 |  |
 | ------- |
@@ -78,6 +80,7 @@
 | [0088-merge-sorted-array](https://github.com/CodeMaverick2/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
+| [2581-divide-players-into-teams-of-equal-skill](https://github.com/CodeMaverick2/DSA/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 ## Hash Table
 |  |
 | ------- |
@@ -92,6 +95,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
 | [1694-make-sum-divisible-by-p](https://github.com/CodeMaverick2/DSA/tree/master/1694-make-sum-divisible-by-p) |
+| [2581-divide-players-into-teams-of-equal-skill](https://github.com/CodeMaverick2/DSA/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/CodeMaverick2/DSA/tree/master/2609-distinct-prime-factors-of-product-of-array) |
 ## Bit Manipulation
 |  |
