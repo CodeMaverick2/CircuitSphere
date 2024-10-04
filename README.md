@@ -25,6 +25,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/CodeMaverick2/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0043-multiply-strings](https://github.com/CodeMaverick2/DSA/tree/master/0043-multiply-strings) |
+| [1532-reformat-the-string](https://github.com/CodeMaverick2/DSA/tree/master/1532-reformat-the-string) |
 ## Simulation
 |  |
 | ------- |
