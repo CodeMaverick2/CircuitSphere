@@ -1,20 +1,18 @@
 class Solution {
     public int findLongestChain(int[][] pairs) {
         int n = pairs.length;
-        int [] dp = new int [n];
-        int maxi=0;
+        int[] dp = new int[n];
         Arrays.fill(dp,1);
-        Arrays.sort(pairs, (a, b) -> Integer.compare(a[0], b[0]));
+        Arrays.sort(pairs, (a,b)-> Integer.compare(a[0],b[0]));
+        int ans = 0;
         for(int i=0;i<n;i++){
             for(int j=0;j<i;j++){
-                if(pairs[i][0]>pairs[j][1] && 1+dp[j]>dp[i]){
-                    dp[i]=1+dp[j];
+                if(pairs[i][0]>pairs[j][1] && dp[j]+1>dp[i]){
+                    dp[i] = dp[j]+1;
                 }
             }
-        }   
-        for(int i=0;i<n;i++){
-            maxi = Math.max(maxi, dp[i]);
-        }   
-        return maxi;
+            ans = Math.max(ans, dp[i]);
+        }
+        return ans;
     }
 }
