@@ -7,10 +7,9 @@ class Solution {
             int len = 0;
             for(int j=0;j<i;j++){
                 if(nums[j]<nums[i]){
-                    len = Math.max(dp[j],len);
+                    dp[i] = Math.max(dp[i],1+dp[j]);
                 }
             }
-            dp[i] = len+1;
             ans = Math.max(ans, dp[i]);
         }
         return ans;
