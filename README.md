@@ -57,6 +57,7 @@
 | [0493-reverse-pairs](https://github.com/CodeMaverick2/DSA/tree/master/0493-reverse-pairs) |
 | [0628-maximum-product-of-three-numbers](https://github.com/CodeMaverick2/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [1046-max-consecutive-ones-iii](https://github.com/CodeMaverick2/DSA/tree/master/1046-max-consecutive-ones-iii) |
 | [1139-previous-permutation-with-one-swap](https://github.com/CodeMaverick2/DSA/tree/master/1139-previous-permutation-with-one-swap) |
 | [1284-four-divisors](https://github.com/CodeMaverick2/DSA/tree/master/1284-four-divisors) |
@@ -147,10 +148,12 @@
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/CodeMaverick2/DSA/tree/master/0493-reverse-pairs) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
 ## Segment Tree
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/CodeMaverick2/DSA/tree/master/0493-reverse-pairs) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
 ## Merge Sort
 |  |
 | ------- |
@@ -194,6 +197,7 @@
 | [0042-trapping-rain-water](https://github.com/CodeMaverick2/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/CodeMaverick2/DSA/tree/master/0053-maximum-subarray) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/CodeMaverick2/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
 ## Stack
 |  |
 | ------- |
