@@ -2,8 +2,8 @@ class Solution {
     public int lengthOfLIS(int[] nums) {
         int[] dp = new int[nums.length];
         int ans = 0;
-        Arrays.fill(dp,1);
         for(int i=0;i<nums.length;i++){
+            dp[i] = 1;
             int len = 0;
             for(int j=0;j<i;j++){
                 if(nums[j]<nums[i]){
