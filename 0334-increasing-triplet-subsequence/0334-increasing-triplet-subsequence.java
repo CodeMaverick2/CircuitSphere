@@ -1,15 +1,16 @@
 class Solution {
     public boolean increasingTriplet(int[] nums) {
-        if(nums.length<3){
+        int n = nums.length;
+        if(n<3){
             return false;
         }
-        int first = Integer.MAX_VALUE;
-        int second = Integer.MAX_VALUE;
-        for(int num : nums){
-            if(num <= first){
-                first = num;
-            }else if (num <= second){
-                second = num;
+        int f = Integer.MAX_VALUE;
+        int s = Integer.MAX_VALUE;
+        for(int i=0;i<n;i++){
+            if(nums[i]<=f){
+                f = nums[i];
+            }else if(nums[i]<=s){
+                s = nums[i];
             }else{
                 return true;
             }
