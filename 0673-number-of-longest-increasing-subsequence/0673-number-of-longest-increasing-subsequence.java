@@ -12,18 +12,18 @@ class Solution {
                         dp[i] = dp[j]+1;
                         cnt[i] = cnt[j];
                     }else if(dp[j]+1==dp[i]){
-                        cnt[i] += cnt[j];
+                        cnt[i]  += cnt[j];
                     }
                 }
             }
         }
-        int ml = 0;
+        int maxlen = 0;
         for(int i=0;i<n;i++){
-            ml = Math.max(ml, dp[i]);
+            maxlen = Math.max(maxlen, dp[i]);
         }
         int ans = 0;
         for(int i=0;i<n;i++){
-            if(dp[i]==ml){
+            if(dp[i]==maxlen){
                 ans += cnt[i];
             }
         }
