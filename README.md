@@ -52,6 +52,7 @@
 | [0204-count-primes](https://github.com/CodeMaverick2/DSA/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/CodeMaverick2/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0334-increasing-triplet-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0334-increasing-triplet-subsequence) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0493-reverse-pairs](https://github.com/CodeMaverick2/DSA/tree/master/0493-reverse-pairs) |
@@ -190,6 +191,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/CodeMaverick2/DSA/tree/master/0011-container-with-most-water) |
+| [0334-increasing-triplet-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0334-increasing-triplet-subsequence) |
 | [1139-previous-permutation-with-one-swap](https://github.com/CodeMaverick2/DSA/tree/master/1139-previous-permutation-with-one-swap) |
 ## Dynamic Programming
 |  |
