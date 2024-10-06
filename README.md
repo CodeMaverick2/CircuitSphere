@@ -59,6 +59,7 @@
 | [0493-reverse-pairs](https://github.com/CodeMaverick2/DSA/tree/master/0493-reverse-pairs) |
 | [0628-maximum-product-of-three-numbers](https://github.com/CodeMaverick2/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
+| [0646-maximum-length-of-pair-chain](https://github.com/CodeMaverick2/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [1046-max-consecutive-ones-iii](https://github.com/CodeMaverick2/DSA/tree/master/1046-max-consecutive-ones-iii) |
 | [1139-previous-permutation-with-one-swap](https://github.com/CodeMaverick2/DSA/tree/master/1139-previous-permutation-with-one-swap) |
@@ -93,6 +94,7 @@
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
 | [0628-maximum-product-of-three-numbers](https://github.com/CodeMaverick2/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
+| [0646-maximum-length-of-pair-chain](https://github.com/CodeMaverick2/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [1533-display-table-of-food-orders-in-a-restaurant](https://github.com/CodeMaverick2/DSA/tree/master/1533-display-table-of-food-orders-in-a-restaurant) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/CodeMaverick2/DSA/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 ## Hash Table
@@ -194,6 +196,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/CodeMaverick2/DSA/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0334-increasing-triplet-subsequence) |
+| [0646-maximum-length-of-pair-chain](https://github.com/CodeMaverick2/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [1139-previous-permutation-with-one-swap](https://github.com/CodeMaverick2/DSA/tree/master/1139-previous-permutation-with-one-swap) |
 ## Dynamic Programming
 |  |
@@ -201,6 +204,7 @@
 | [0042-trapping-rain-water](https://github.com/CodeMaverick2/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/CodeMaverick2/DSA/tree/master/0053-maximum-subarray) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/CodeMaverick2/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0646-maximum-length-of-pair-chain](https://github.com/CodeMaverick2/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
 ## Stack
 |  |
