@@ -3,18 +3,18 @@ class Solution {
         int n = nums.length;
         int[] dp = new int[n];
         int ans = 0;
-        for(int x : nums){
-            int i = 0;
-            int j = ans;
+        for(int cur : nums){
+            int i=0;
+            int j=ans;
             while(i!=j){
-                int mid = (i+j)/2;
-                if(dp[mid]<x){
-                    i = mid+1;
+                int m = (i+j)/2;
+                if(dp[m]<cur){
+                    i = m+1;
                 }else{
-                    j = mid;
+                    j = m;
                 }
             }
-            dp[i] = x;
+            dp[i] = cur;
             if(i==ans){
                 ans++;
             }
