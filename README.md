@@ -27,10 +27,12 @@
 | [0043-multiply-strings](https://github.com/CodeMaverick2/DSA/tree/master/0043-multiply-strings) |
 | [1532-reformat-the-string](https://github.com/CodeMaverick2/DSA/tree/master/1532-reformat-the-string) |
 | [1533-display-table-of-food-orders-in-a-restaurant](https://github.com/CodeMaverick2/DSA/tree/master/1533-display-table-of-food-orders-in-a-restaurant) |
+| [2800-minimum-string-length-after-removing-substrings](https://github.com/CodeMaverick2/DSA/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Simulation
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/CodeMaverick2/DSA/tree/master/0043-multiply-strings) |
+| [2800-minimum-string-length-after-removing-substrings](https://github.com/CodeMaverick2/DSA/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Array
 |  |
 | ------- |
@@ -213,6 +215,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/CodeMaverick2/DSA/tree/master/0042-trapping-rain-water) |
+| [2800-minimum-string-length-after-removing-substrings](https://github.com/CodeMaverick2/DSA/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Monotonic Stack
 |  |
 | ------- |
