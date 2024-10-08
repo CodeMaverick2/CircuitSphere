@@ -1,15 +1,15 @@
 class Solution {
     public int minSwaps(String s) {
-        Stack<Character> st = new Stack<>(); 
-        for(char i:s.toCharArray()){
-            if (i=='['){
-                st.push(i);
-            }else if(!st.isEmpty() && st.peek()=='['){
-                st.pop(); 
+        int tmp = 0;
+        int res = 0;
+        for(char a:s.toCharArray()){
+            if(a==']'){
+                tmp++;
             }else{
-                st.push(i);
+                tmp--;
             }
+            res = Math.max(res,tmp);
         }
-        return (int)Math.ceil((st.size()/2) /2.0);
+        return (res+1)/2;
     }
 }
