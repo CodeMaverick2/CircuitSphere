@@ -25,6 +25,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/CodeMaverick2/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0043-multiply-strings](https://github.com/CodeMaverick2/DSA/tree/master/0043-multiply-strings) |
+| [0957-minimum-add-to-make-parentheses-valid](https://github.com/CodeMaverick2/DSA/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1532-reformat-the-string](https://github.com/CodeMaverick2/DSA/tree/master/1532-reformat-the-string) |
 | [1533-display-table-of-food-orders-in-a-restaurant](https://github.com/CodeMaverick2/DSA/tree/master/1533-display-table-of-food-orders-in-a-restaurant) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/CodeMaverick2/DSA/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
@@ -203,6 +204,7 @@
 | [0011-container-with-most-water](https://github.com/CodeMaverick2/DSA/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0334-increasing-triplet-subsequence) |
 | [0646-maximum-length-of-pair-chain](https://github.com/CodeMaverick2/DSA/tree/master/0646-maximum-length-of-pair-chain) |
+| [0957-minimum-add-to-make-parentheses-valid](https://github.com/CodeMaverick2/DSA/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1139-previous-permutation-with-one-swap](https://github.com/CodeMaverick2/DSA/tree/master/1139-previous-permutation-with-one-swap) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/CodeMaverick2/DSA/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Dynamic Programming
@@ -218,6 +220,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/CodeMaverick2/DSA/tree/master/0042-trapping-rain-water) |
+| [0957-minimum-add-to-make-parentheses-valid](https://github.com/CodeMaverick2/DSA/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/CodeMaverick2/DSA/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/CodeMaverick2/DSA/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Monotonic Stack
