@@ -7,16 +7,16 @@ class Solution {
             s.add(i);
         }
         for(int i=0;i<n;i++){
-            int curr = nums[i];
-            int curans = 1;
-            if(s.contains(curr-1)){
+            int cur = 1;
+            int a = nums[i];
+            if(s.contains(a-1)){
                 continue;
             }
-            while(s.contains(curr+1)){
-                curr++;
-                curans++;
+            while(s.contains(a+1)){
+                cur++;
+                a++;
             }
-            ans = Math.max(ans, curans);
+            ans = Math.max(ans, cur);
         }
         return ans;
     }
