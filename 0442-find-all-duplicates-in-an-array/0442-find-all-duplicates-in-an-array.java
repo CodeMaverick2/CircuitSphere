@@ -1,10 +1,10 @@
 class Solution {
     public List<Integer> findDuplicates(int[] nums) {
-        List<Integer> ans = new ArrayList<>();
         int n = nums.length;
+        List<Integer> ans = new ArrayList<>();
         for(int i=0;i<n;i++){
-            while(nums[i] != nums[nums[i]-1]){
-                swap(i, nums[i]-1,nums);
+            while(nums[i]-1<n && nums[i]!=nums[nums[i]-1]){
+                swap(nums, i, nums[i]-1);
             }
         }
         for(int i=0;i<n;i++){
@@ -14,9 +14,9 @@ class Solution {
         }
         return ans;
     }
-    public void swap(int i, int j, int[] A){
-        int temp = A[i];
-        A[i] = A[j];
-        A[j] = temp;
+    public void swap(int[] nums, int i, int j){
+        int t = nums[i];
+        nums[i] = nums[j];
+        nums[j] = t;
     }
 }
