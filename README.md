@@ -66,6 +66,7 @@
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
 | [0646-maximum-length-of-pair-chain](https://github.com/CodeMaverick2/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [1002-maximum-width-ramp](https://github.com/CodeMaverick2/DSA/tree/master/1002-maximum-width-ramp) |
 | [1046-max-consecutive-ones-iii](https://github.com/CodeMaverick2/DSA/tree/master/1046-max-consecutive-ones-iii) |
 | [1139-previous-permutation-with-one-swap](https://github.com/CodeMaverick2/DSA/tree/master/1139-previous-permutation-with-one-swap) |
 | [1284-four-divisors](https://github.com/CodeMaverick2/DSA/tree/master/1284-four-divisors) |
@@ -221,12 +222,14 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/CodeMaverick2/DSA/tree/master/0042-trapping-rain-water) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/CodeMaverick2/DSA/tree/master/0957-minimum-add-to-make-parentheses-valid) |
+| [1002-maximum-width-ramp](https://github.com/CodeMaverick2/DSA/tree/master/1002-maximum-width-ramp) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/CodeMaverick2/DSA/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/CodeMaverick2/DSA/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/CodeMaverick2/DSA/tree/master/0042-trapping-rain-water) |
+| [1002-maximum-width-ramp](https://github.com/CodeMaverick2/DSA/tree/master/1002-maximum-width-ramp) |
 ## Linked List
 |  |
 | ------- |
