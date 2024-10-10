@@ -12,6 +12,7 @@
 | [0202-happy-number](https://github.com/CodeMaverick2/DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/CodeMaverick2/DSA/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/CodeMaverick2/DSA/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/CodeMaverick2/DSA/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/CodeMaverick2/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0910-nth-magical-number](https://github.com/CodeMaverick2/DSA/tree/master/0910-nth-magical-number) |
 | [1284-four-divisors](https://github.com/CodeMaverick2/DSA/tree/master/1284-four-divisors) |
@@ -55,6 +56,7 @@
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/CodeMaverick2/DSA/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/CodeMaverick2/DSA/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/CodeMaverick2/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/CodeMaverick2/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0300-longest-increasing-subsequence) |
@@ -99,6 +101,7 @@
 | [0075-sort-colors](https://github.com/CodeMaverick2/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/CodeMaverick2/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/CodeMaverick2/DSA/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/CodeMaverick2/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
 | [0646-maximum-length-of-pair-chain](https://github.com/CodeMaverick2/DSA/tree/master/0646-maximum-length-of-pair-chain) |
@@ -114,6 +117,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/CodeMaverick2/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/CodeMaverick2/DSA/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/CodeMaverick2/DSA/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
@@ -125,12 +129,14 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/CodeMaverick2/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/CodeMaverick2/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
 ## Binary Search
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/CodeMaverick2/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0268-missing-number](https://github.com/CodeMaverick2/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/CodeMaverick2/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/CodeMaverick2/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0493-reverse-pairs](https://github.com/CodeMaverick2/DSA/tree/master/0493-reverse-pairs) |
