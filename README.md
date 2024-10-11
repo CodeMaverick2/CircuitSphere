@@ -55,6 +55,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/CodeMaverick2/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/CodeMaverick2/DSA/tree/master/0204-count-primes) |
+| [0229-majority-element-ii](https://github.com/CodeMaverick2/DSA/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/CodeMaverick2/DSA/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/CodeMaverick2/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0283-move-zeroes) |
@@ -102,6 +103,7 @@
 | [0075-sort-colors](https://github.com/CodeMaverick2/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/CodeMaverick2/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/CodeMaverick2/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/CodeMaverick2/DSA/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/CodeMaverick2/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
@@ -118,6 +120,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/CodeMaverick2/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/CodeMaverick2/DSA/tree/master/0202-happy-number) |
+| [0229-majority-element-ii](https://github.com/CodeMaverick2/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/CodeMaverick2/DSA/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -159,6 +162,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/CodeMaverick2/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/CodeMaverick2/DSA/tree/master/0229-majority-element-ii) |
 ## Matrix
 |  |
 | ------- |
