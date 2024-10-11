@@ -30,12 +30,11 @@ class Solution {
                 c2++;
             }
         }
-        int g = (int)nums.length/3+ 1;
         ArrayList<Integer> res = new ArrayList<>();
-        if(c1>=g){
+        if(c1>(nums.length/3)){
             res.add(e1);
         }
-        if(c2>=g){
+        if(c2>(nums.length/3)){
             res.add(e2);
         }
         return res;
