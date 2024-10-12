@@ -1,20 +1,20 @@
 class Solution {
     public int countPrimes(int n) {
-        boolean[] p = new boolean[n];
-        Arrays.fill(p,true);
-        int ans = 0;
+        boolean[] isprime = new boolean[n];
+        Arrays.fill(isprime, true);
         for(int i=2;i*i<n;i++){
-            if(p[i]){
+            if(isprime[i]){
                 for(int j=i*i;j<n;j+=i){
-                    p[j] = false;
+                    isprime[j] = false;
                 }
             }
         }
+        int ans = 0;
         for(int i=2;i<n;i++){
-            if(p[i]){
+            if(isprime[i]){
                 ans++;
             }
-        }
+        } 
         return ans;
     }
 }
