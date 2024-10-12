@@ -3,17 +3,24 @@ class Solution {
         int n = A.length;
         for(int i=0;i<n;i++){
             for(int j=i+1;j<n;j++){
-                int temp = A[i][j];
+                int t = A[i][j];
                 A[i][j] = A[j][i];
-                A[j][i] = temp;
+                A[j][i] = t;
             }
         }
         for(int i=0;i<n;i++){
-            for(int j=0;j<n/2;j++){
-                int temp = A[i][j];
-                A[i][j] = A[i][n-j-1];
-                A[i][n-j-1] = temp;
-            }
+            rev(A,i);
+        }
+    }
+    public void rev(int[][] A, int i){
+        int s = 0;
+        int e = A.length-1;
+        while(s<e){
+            int t = A[i][s];
+            A[i][s] = A[i][e];
+            A[i][e] = t;
+            s++;
+            e--;
         }
     }
 }
