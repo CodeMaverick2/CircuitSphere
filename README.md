@@ -27,6 +27,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/CodeMaverick2/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0043-multiply-strings](https://github.com/CodeMaverick2/DSA/tree/master/0043-multiply-strings) |
+| [0424-longest-repeating-character-replacement](https://github.com/CodeMaverick2/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/CodeMaverick2/DSA/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1532-reformat-the-string](https://github.com/CodeMaverick2/DSA/tree/master/1532-reformat-the-string) |
 | [1533-display-table-of-food-orders-in-a-restaurant](https://github.com/CodeMaverick2/DSA/tree/master/1533-display-table-of-food-orders-in-a-restaurant) |
@@ -129,6 +130,7 @@
 | [0202-happy-number](https://github.com/CodeMaverick2/DSA/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/CodeMaverick2/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/CodeMaverick2/DSA/tree/master/0268-missing-number) |
+| [0424-longest-repeating-character-replacement](https://github.com/CodeMaverick2/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
@@ -211,6 +213,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/CodeMaverick2/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/CodeMaverick2/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [1046-max-consecutive-ones-iii](https://github.com/CodeMaverick2/DSA/tree/master/1046-max-consecutive-ones-iii) |
 | [2856-count-complete-subarrays-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/2856-count-complete-subarrays-in-an-array) |
 ## Prefix Sum
