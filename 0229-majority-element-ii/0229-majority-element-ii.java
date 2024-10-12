@@ -2,41 +2,41 @@ class Solution {
     public List<Integer> majorityElement(int[] nums) {
         int c1 = 0;
         int c2 = 0;
-        int e1 = Integer.MIN_VALUE;
-        int e2 = Integer.MIN_VALUE;
-        for(int i=0;i<nums.length;i++){
-            if(c1==0&&e2!=nums[i]){
+        int ea = Integer.MIN_VALUE;
+        int eb = Integer.MIN_VALUE;
+        int n = nums.length;
+        for(int i=0;i<n;i++){
+            if(c1==0 && eb!=nums[i]){
                 c1 = 1;
-                e1 = nums[i];
-            }else if(c2==0&&e1!=nums[i]){
+                ea = nums[i];
+            }else if(c2==0 && ea!=nums[i]){
                 c2 = 1;
-                e2 = nums[i];
-            }else if(e1==nums[i]){
+                eb = nums[i];
+            }else if(nums[i]==ea){
                 c1++;
-            }else if(e2==nums[i]){
+            }else if(nums[i]==eb){
                 c2++;
             }else{
                 c1--;
                 c2--;
             }
         }
+        List<Integer> ans = new ArrayList<>();
         c1 = 0;
         c2 = 0;
-        for(int i=0;i<nums.length;i++){
-            if(nums[i]==e1){
+        for(int i=0;i<n;i++){
+            if(ea==nums[i]){
                 c1++;
-            }
-            if(nums[i]==e2){
+            }else if(eb==nums[i]){
                 c2++;
             }
         }
-        ArrayList<Integer> res = new ArrayList<>();
-        if(c1>(nums.length/3)){
-            res.add(e1);
+        if(c1 > n/3){
+            ans.add(ea);
         }
-        if(c2>(nums.length/3)){
-            res.add(e2);
+        if(c2 > n/3){
+            ans.add(eb);
         }
-        return res;
+        return ans;
     }
 }
