@@ -1,23 +1,23 @@
 class Solution {
-    int mod = (int)(1e9+7);
     public int reversePairs(int[] A) {
-        return m(0,A.length-1,A);
+        return f(A, 0, A.length-1);
     }
-    public int m(int s, int e, int[]A){
-        int ans = 0;
+    public int f(int[] A, int s, int e){
+        int count = 0;
         if(s<e){
-            int mid = s+(e-s)/2;
-            ans += m(s,mid,A);
-            ans += m(mid+1,e,A);
-            ans += ms(s,mid,e,A);
+            int m = s+(e-s)/2;
+            count += f(A,s,m);
+            count += f(A,m+1,e);
+            count += m(A,s,m,e);
         }
-        return ans;
+        return count;
     }
-    public int ms(int s, int m, int e, int[]A){
+    public int m(int[] A, int s, int m, int e){
         int l = s;
-        int r= m+1;
-        int[] temp = new int[e-s+1];
+        int r = m+1;
+        int k = 0;
         int ans = 0;
+        int[] temp = new int[e-l+1];
         while(l<=m && r<=e){
             if(A[l]<=2L*A[r]){
                 l++;
@@ -28,7 +28,6 @@ class Solution {
         }
         l = s;
         r = m+1;
-        int k=0;
         while(l<=m && r<=e){
             if(A[l]<=A[r]){
                 temp[k++] = A[l++];
