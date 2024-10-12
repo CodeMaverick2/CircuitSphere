@@ -2,18 +2,18 @@ class Solution {
     public void setZeroes(int[][] A) {
         int n = A.length;
         int m = A[0].length;
-        boolean rz = false;
-        boolean cz = false;
+        int rz = 0;
+        int cz = 0;
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
                 if(A[i][j]==0){
                     A[i][0] = 0;
                     A[0][j] = 0;
                     if(i==0){
-                        rz = true;
+                        rz++;
                     }
                     if(j==0){
-                        cz = true;
+                        cz++;
                     }
                 }
             }
@@ -25,12 +25,12 @@ class Solution {
                 }
             }
         }
-        if(rz){
+        if(rz>0){
             for(int i=0;i<m;i++){
                 A[0][i] = 0;
             }
         }
-        if(cz){
+        if(cz>0){
             for(int i=0;i<n;i++){
                 A[i][0] = 0;
             }
