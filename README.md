@@ -78,6 +78,7 @@
 | [1694-make-sum-divisible-by-p](https://github.com/CodeMaverick2/DSA/tree/master/1694-make-sum-divisible-by-p) |
 | [2054-the-number-of-the-smallest-unoccupied-chair](https://github.com/CodeMaverick2/DSA/tree/master/2054-the-number-of-the-smallest-unoccupied-chair) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/CodeMaverick2/DSA/tree/master/2106-find-greatest-common-divisor-of-array) |
+| [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/CodeMaverick2/DSA/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/CodeMaverick2/DSA/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/CodeMaverick2/DSA/tree/master/2609-distinct-prime-factors-of-product-of-array) |
 | [2856-count-complete-subarrays-in-an-array](https://github.com/CodeMaverick2/DSA/tree/master/2856-count-complete-subarrays-in-an-array) |
@@ -96,6 +97,7 @@
 | [0283-move-zeroes](https://github.com/CodeMaverick2/DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/CodeMaverick2/DSA/tree/master/0287-find-the-duplicate-number) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/CodeMaverick2/DSA/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/CodeMaverick2/DSA/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/CodeMaverick2/DSA/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 ## Sorting
 |  |
@@ -111,6 +113,7 @@
 | [0645-set-mismatch](https://github.com/CodeMaverick2/DSA/tree/master/0645-set-mismatch) |
 | [0646-maximum-length-of-pair-chain](https://github.com/CodeMaverick2/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [1533-display-table-of-food-orders-in-a-restaurant](https://github.com/CodeMaverick2/DSA/tree/master/1533-display-table-of-food-orders-in-a-restaurant) |
+| [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/CodeMaverick2/DSA/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/CodeMaverick2/DSA/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 ## Hash Table
 |  |
@@ -214,6 +217,7 @@
 | [0238-product-of-array-except-self](https://github.com/CodeMaverick2/DSA/tree/master/0238-product-of-array-except-self) |
 | [1046-max-consecutive-ones-iii](https://github.com/CodeMaverick2/DSA/tree/master/1046-max-consecutive-ones-iii) |
 | [1694-make-sum-divisible-by-p](https://github.com/CodeMaverick2/DSA/tree/master/1694-make-sum-divisible-by-p) |
+| [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/CodeMaverick2/DSA/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 ## Greedy
 |  |
 | ------- |
@@ -223,6 +227,7 @@
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/CodeMaverick2/DSA/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1139-previous-permutation-with-one-swap](https://github.com/CodeMaverick2/DSA/tree/master/1139-previous-permutation-with-one-swap) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/CodeMaverick2/DSA/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/CodeMaverick2/DSA/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -286,4 +291,5 @@
 |  |
 | ------- |
 | [2054-the-number-of-the-smallest-unoccupied-chair](https://github.com/CodeMaverick2/DSA/tree/master/2054-the-number-of-the-smallest-unoccupied-chair) |
+| [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/CodeMaverick2/DSA/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 <!---LeetCode Topics End-->
