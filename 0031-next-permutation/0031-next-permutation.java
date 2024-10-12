@@ -1,36 +1,34 @@
 class Solution {
-    public void nextPermutation(int[] A) {
-        int n = A.length;
+    public void nextPermutation(int[] nums) {
         int idx = -1;
+        int n = nums.length;
         for(int i=n-2;i>=0;i--){
-            if(A[i]<A[i+1]){
+            if(nums[i]<nums[i+1]){
                 idx = i;
                 break;
             }
         }
         if(idx==-1){
-            r(0,n-1,A);
+            rev(nums,0,n-1);
             return;
         }
         for(int i=n-1;i>idx;i--){
-            if(A[i]>A[idx]){
-                swap(i,idx,A);
-                break;
+            if(nums[i]>nums[idx]){
+                int t = nums[i];
+                nums[i] = nums[idx];
+                nums[idx] = t;
+                rev(nums,idx+1,n-1);
+                return;
             }
         }
-        r(idx+1,n-1,A);
     }
-    public void swap(int i ,int j, int[]A){
-        int temp = A[i];
-        A[i] = A[j];
-        A[j] = temp;
-    }
-    public void r(int st, int e, int[]A){
-        while(st<e){
-            swap(st,e,A);
-            st++;
+    public void rev(int[] nums, int s, int e){
+        while(s<e){
+            int t = nums[s];
+            nums[s] = nums[e];
+            nums[e] = t;
+            s++;
             e--;
         }
     }
-    
 }
