@@ -3,11 +3,11 @@ class Solution {
         int[] arr = new int[26];
         int ans = 0;
         int st = 0;
-        int curr = 0;
+        int cur = 0;
         for(int i=0;i<s.length();i++){
             arr[s.charAt(i)-'A']++;
-            curr = Math.max(curr, arr[s.charAt(i)-'A']);
-            while((i-st+1)-curr>k){
+            cur = Math.max(cur, arr[s.charAt(i)-'A']);
+            while((i-st+1)-cur>k){
                 arr[s.charAt(st)-'A']--;
                 st++;
             }
