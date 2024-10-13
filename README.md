@@ -77,6 +77,7 @@
 | [1046-max-consecutive-ones-iii](https://github.com/CodeMaverick2/DSA/tree/master/1046-max-consecutive-ones-iii) |
 | [1139-previous-permutation-with-one-swap](https://github.com/CodeMaverick2/DSA/tree/master/1139-previous-permutation-with-one-swap) |
 | [1284-four-divisors](https://github.com/CodeMaverick2/DSA/tree/master/1284-four-divisors) |
+| [1497-design-a-stack-with-increment-operation](https://github.com/CodeMaverick2/DSA/tree/master/1497-design-a-stack-with-increment-operation) |
 | [1533-display-table-of-food-orders-in-a-restaurant](https://github.com/CodeMaverick2/DSA/tree/master/1533-display-table-of-food-orders-in-a-restaurant) |
 | [1694-make-sum-divisible-by-p](https://github.com/CodeMaverick2/DSA/tree/master/1694-make-sum-divisible-by-p) |
 | [2054-the-number-of-the-smallest-unoccupied-chair](https://github.com/CodeMaverick2/DSA/tree/master/2054-the-number-of-the-smallest-unoccupied-chair) |
@@ -253,6 +254,7 @@
 | [0042-trapping-rain-water](https://github.com/CodeMaverick2/DSA/tree/master/0042-trapping-rain-water) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/CodeMaverick2/DSA/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1002-maximum-width-ramp](https://github.com/CodeMaverick2/DSA/tree/master/1002-maximum-width-ramp) |
+| [1497-design-a-stack-with-increment-operation](https://github.com/CodeMaverick2/DSA/tree/master/1497-design-a-stack-with-increment-operation) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/CodeMaverick2/DSA/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/CodeMaverick2/DSA/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Monotonic Stack
@@ -303,4 +305,8 @@
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/CodeMaverick2/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [2054-the-number-of-the-smallest-unoccupied-chair](https://github.com/CodeMaverick2/DSA/tree/master/2054-the-number-of-the-smallest-unoccupied-chair) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/CodeMaverick2/DSA/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
+## Design
+|  |
+| ------- |
+| [1497-design-a-stack-with-increment-operation](https://github.com/CodeMaverick2/DSA/tree/master/1497-design-a-stack-with-increment-operation) |
 <!---LeetCode Topics End-->
