@@ -29,6 +29,7 @@
 | [0043-multiply-strings](https://github.com/CodeMaverick2/DSA/tree/master/0043-multiply-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/CodeMaverick2/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/CodeMaverick2/DSA/tree/master/0957-minimum-add-to-make-parentheses-valid) |
+| [1304-longest-happy-string](https://github.com/CodeMaverick2/DSA/tree/master/1304-longest-happy-string) |
 | [1532-reformat-the-string](https://github.com/CodeMaverick2/DSA/tree/master/1532-reformat-the-string) |
 | [1533-display-table-of-food-orders-in-a-restaurant](https://github.com/CodeMaverick2/DSA/tree/master/1533-display-table-of-food-orders-in-a-restaurant) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/CodeMaverick2/DSA/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
@@ -239,6 +240,7 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/CodeMaverick2/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/CodeMaverick2/DSA/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1139-previous-permutation-with-one-swap](https://github.com/CodeMaverick2/DSA/tree/master/1139-previous-permutation-with-one-swap) |
+| [1304-longest-happy-string](https://github.com/CodeMaverick2/DSA/tree/master/1304-longest-happy-string) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/CodeMaverick2/DSA/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/CodeMaverick2/DSA/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [3195-separate-black-and-white-balls](https://github.com/CodeMaverick2/DSA/tree/master/3195-separate-black-and-white-balls) |
@@ -306,6 +308,7 @@
 |  |
 | ------- |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/CodeMaverick2/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
+| [1304-longest-happy-string](https://github.com/CodeMaverick2/DSA/tree/master/1304-longest-happy-string) |
 | [2054-the-number-of-the-smallest-unoccupied-chair](https://github.com/CodeMaverick2/DSA/tree/master/2054-the-number-of-the-smallest-unoccupied-chair) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/CodeMaverick2/DSA/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 ## Design
